@@ -1,9 +1,9 @@
-[project]
-name = "package_name"
+[M8 Final Project]
+name = "Quarterly On Call Staff Scheduler"
 version = "0.10.0"
 description = "A python package."
 authors = [
-    {name = "Your Name",email = "you@example.com"}
+    {name = "Kelsterine",email = "kelsterine@gmail.com"}
 ]
 license = "BSD-3-Clause"
 readme = "README.md"
